@@ -102,7 +102,7 @@
   .gs-editorial-bar a{color:#0f2340;font-weight:700;text-decoration:underline;}
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"공무원 평정점수 순위 예측 가이드 — 내 명부 순위 추정하는 방법","description":"공무원 승진후보자명부에서 내 평정점수가 몇 위인지 추정하는 방법을 설명합니다. 경쟁자 점수 분포 분석, 결원 예측, 승진 시기 역산법까지 실전 가이드를 제공합니다.","image":"https://gong-score.co.kr/og-image.png","inLanguage":"ko","datePublished":"2026-07-08","dateModified":"2026-11-20","author":{"@type":"Organization","name":"공스코어 편집팀","url":"https://gong-score.co.kr/about.html"},"publisher":{"@type":"Organization","name":"공스코어","url":"https://gong-score.co.kr/","logo":{"@type":"ImageObject","url":"https://gong-score.co.kr/icon-512.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://gong-score.co.kr/score-rank-simulator.html"}}
+{"@context":"https://schema.org","@type":"Article","headline":"공무원 평정점수 순위 예측 가이드 — 내 명부 순위 추정하는 방법","description":"공무원 승진후보자명부에서 내 평정점수가 몇 위인지 추정하는 방법을 설명합니다. 경쟁자 점수 분포 분석, 결원 예측, 승진 시기 역산법까지 실전 가이드를 제공합니다.","image":"https://gong-score.co.kr/og-image.png","inLanguage":"ko","datePublished": "2026-06-16","dateModified": "2026-12-05","author":{"@type":"Organization","name":"공스코어 편집팀","url":"https://gong-score.co.kr/about.html"},"publisher":{"@type":"Organization","name":"공스코어","url":"https://gong-score.co.kr/","logo":{"@type":"ImageObject","url":"https://gong-score.co.kr/icon-512.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://gong-score.co.kr/score-rank-simulator.html"}}
 </script>
 <link rel="stylesheet" href="/gs-ui.css?v=20261121b">
 <script src="/gs-ui.js?v=20261121b" defer></script>
@@ -192,14 +192,14 @@
 <div class="article-hero">
     <span class="tag">순위 분석</span>
     <h1>공무원 평정점수 순위 예측 가이드<br>— 내 명부 순위 추정하는 법</h1>
-    <p class="meta">최종 업데이트 2026년 · 지방공무원 평정 규칙 기준</p>
+    <p class="meta">최종 업데이트 2026년 12월 · 지방공무원 평정 규칙 기준</p>
   </div>
 
 
   <div class="card">
     <h2><span class="num">1</span> 왜 순위 예측이 중요한가?</h2>
     <p>평정점수 자체가 높아도 <strong>경쟁자들과의 상대적 순위</strong>를 모르면 실제 승진 시기를 가늠하기 어렵습니다. 예를 들어 내 점수가 75점이라도 경쟁자 대부분이 76점 이상이라면 명부 하위권이 됩니다.</p>
-    <p>순위를 미리 추정해두면 가점 취득 우선순위 설정, 어학 성적 갱신 시기, 자격증 준비 일정 등을 전략적으로 결정할 수 있습니다.</p>
+    <p>내 대략적인 서열 구간을 미리 가늠해 보면 직무 자격증 응시 순서나 공인어학 성적 재취득 시점, 전보 희망 일정을 훨씬 합리적으로 짤 수 있습니다.</p>
     <div class="hint">💡 승진후보자명부 순위의 열람·고지 방식은 자치단체마다 다르므로, 정기 명부 발효일 이후 소속 기관 인사부서를 통해 본인 순위 구간을 확인하는 것이 가장 확실합니다.</div>
     <img src="images/list-flow.svg" alt="평정 기준일부터 명부 작성·발효를 거쳐 승진 발령까지의 흐름" style="width:100%;height:auto;margin-top:16px;border-radius:8px;border:1px solid var(--border);">
   </div>
@@ -354,6 +354,13 @@
     <p><strong>승진임용 범위(배수)와 역산 공식 예시:</strong> 「지방공무원 임용령」 별표4에 따라 결원이 1명이면 7배수(1~7위), 2명이면 5배수(1~10위), 3명이면 4배수(1~12위), 4~5명이면 3배수, 6명 이상이면 2배수 안에 들어야 승진 심사 대상이 됩니다. 예를 들어 내 추정 순위가 <strong>15위</strong>이고 연간 평균 결원이 <strong>5명</strong>이라면, 이번 정기인사에서는 3배수(1~15위) 턱걸이로 심사 대상에 이름을 올리고, <strong>약 2~3개 반기 뒤(1년~1년 6개월 후)</strong> 실질 승진권(1~5위)에 진입할 가능성이 높습니다. 이 기간 동안 가점 0.3~0.5점을 확보해 순위를 3~5계단만 끌어올려도 승진 시점을 반기 하나(6개월) 앞당길 수 있습니다.</p>
   </div>
 
+  <div class="card">
+    <h2><span class="num">7</span> 명부 상단 '소수점 밀집 구간(클러스터)' 현상과 대기 기간 보정법</h2>
+    <p>단순 나눗셈 공식(<code>내 순위 ÷ 연간 결원 수</code>)으로 승진 시기를 예측할 때 반드시 보정해야 할 통계적 특성이 하나 있습니다. 승진후보자명부의 점수 분포는 평균을 중심으로 좌우가 대칭인 종 모양(정규분포)이 아니라, <strong>상위 점수대(88~92점 구간)에 인원이 겹겹이 압축된 극단적 상단 밀집 구조</strong>를 띤다는 점입니다.</p>
+    <p>최저연수를 갓 넘긴 현 계급 1~3년 차 구간에서는 반기마다 경력평정이 약 +2.9점(6개월 × 0.48~0.49점)씩 큼직하게 올라가기 때문에 반기 하나만 지나도 명부 순위가 10~20계단씩 가파르게 상승합니다. 이때의 순위 상승 속도를 보고 <em>"이 속도면 내년에는 1배수에 들겠다"</em>고 낙관하기 쉽지만, 내 점수가 상위 30% 이내인 상단 클러스터에 진입하는 순간부터는 순위 상승 탄력이 급격히 둔화됩니다.</p>
+    <p>상단 클러스터에 모여 있는 선배·동기들은 이미 경력평정이 29.4~30.0점 포화 상태에 도달해 있어 시간 경과로 얻을 수 있는 추가 경력 점수가 거의 없고, 오직 <strong>밀려나는 과거 반기 근평 등급과 새로 들어오는 이번 반기 근평 등급의 차이</strong>, 그리고 소수점 둘째 자리 가산점(0.12~0.50점)으로만 미세하게 자리를 바꿉니다. 게다가 본청 핵심 부서에서 연속 '수'를 받은 후발 주자가 가중 경력 60개월에 도달하며 밑에서 치고 올라오는 <strong>'하방 추월 변수'</strong>까지 작동합니다. 따라서 내 순위가 명부 상위권에 진입했다면 단순 대기 공식에 <strong>최소 0.5~1개 반기의 안전 여유분</strong>을 더해 보수적으로 시기를 잡되, 어학 만료 방어와 직전 반기 근평 수성에 총력을 기울여야 예상 시점에 정확히 승진 관문을 통과할 수 있습니다.</p>
+  </div>
+
 <div class="related-links">
     <h2>📚 함께 읽으면 좋은 글</h2>
     <ul>
@@ -367,8 +374,8 @@
 
   
   <aside class="gs-editorial-bar" aria-label="콘텐츠 검수 정보">
-    <strong>📌 콘텐츠 검수 및 출처 안내</strong> · 작성·검수: <a href="about.html">공스코어 편집팀</a> · 최종 확인: 2026년 11월 20일<br>
-    국가법령정보센터(「지방공무원법」·「지방공무원 임용령」·「지방공무원 평정 규칙」) 및 서울·경기·인천 인사규칙 원문을 대조해 작성했습니다. 더 많은 주제는 <a href="guides.html">승진·인사 가이드 전체 모음(22편)</a>에서 확인하실 수 있습니다.
+    <strong>📌 콘텐츠 검수 및 출처 안내</strong> · 작성·검수: <a href="about.html">공스코어 편집팀</a> · 최종 확인: 2026년 12월 5일<br>
+    국가법령정보센터(「지방공무원법」·「지방공무원 임용령」·「지방공무원 평정 규칙」) 및 서울·경기·인천 인사규칙 원문을 대조해 작성했습니다. 더 많은 주제는 <a href="guides.html">승진·인사 가이드 전체 모음</a>에서 확인하실 수 있습니다.
   </aside>
 
   <div class="cta-box">
