@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9941490255485877" crossorigin="anonymous"></script>
+<meta charset="UTF-8">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0f2340">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/pwa.js" defer></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>지방공무원 당직(숙직·일직) 수당·대체휴무 및 야간·휴일근무수당 병급 구분 법리 | 공스코어</title>
+<meta name="description" content="「지방공무원 복무규정」 제4조와 「지방공무원 수당 등에 관한 규정」 제15조~제17조 기준에 따른 숙직·일직 당직수당과 대체휴무 이월 제한, 일반직 주말 시간외근무수당 vs 현업공무원 야간·휴일근무수당 산식 비교, 동일 시간대 병급 금지 법리 및 재택당직·비상근무 정산 실무를 정리했습니다.">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="공스코어">
+<meta property="og:title" content="지방공무원 당직(숙직·일직) 수당·대체휴무 및 야간·휴일근무수당 병급 구분 법리 | 공스코어">
+<meta property="og:description" content="숙직·일직 대체휴무 6주 사용 원칙, 2026년 단가 기준 시간외·야간·휴일근무수당 비교, 병급 금지 법리와 재난·을지연습 비상근무 정산까지 완벽 해설합니다.">
+<meta property="og:url" content="https://gong-score.co.kr/night-holiday-duty-allowance-guide.html">
+<meta property="og:image" content="https://gong-score.co.kr/og-image.png">
+<link rel="canonical" href="https://gong-score.co.kr/night-holiday-duty-allowance-guide.html">
+<meta property="og:locale" content="ko_KR">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#0f2340;--gold:#c8a84b;--gold-lt:#f0dfa0;--cream:#faf8f3;--paper:#f2ede3;--ink:#1a1a2e;--muted:#6b6b7a;--border:#d8d0be;--green:#1a6b45;--red:#c0392b;--card-shadow:0 2px 20px rgba(15,35,64,.10);}
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Noto Serif KR',serif;background:var(--cream);color:var(--ink);min-height:100vh;}
+
+  header{background:var(--navy);padding:36px 24px 28px;text-align:center;position:relative;overflow:hidden;}
+  header::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent,transparent 24px,rgba(200,168,75,.06) 24px,rgba(200,168,75,.06) 25px);}
+  header .site-title{margin:0;font-size:clamp(1.1rem,4vw,1.6rem);font-weight:700;color:#fff;letter-spacing:-.02em;position:relative;}
+  header .site-title span{color:var(--gold);}
+  header p{margin-top:8px;font-size:.78rem;color:rgba(255,255,255,.55);position:relative;}
+  .gold-line{width:48px;height:2px;background:var(--gold);margin:14px auto 0;position:relative;}
+  nav.breadcrumb{max-width:760px;margin:16px auto 0;padding:0 20px;font-size:.76rem;color:var(--muted);}
+  nav.breadcrumb a{color:var(--gold);text-decoration:none;}
+  main{max-width:760px;margin:0 auto;padding:24px 20px 60px;}
+  .article-hero{background:#fff;border:1px solid var(--border);border-radius:10px;padding:28px 24px 22px;margin-bottom:20px;box-shadow:var(--card-shadow);}
+  .article-hero .tag{display:inline-block;background:var(--navy);color:var(--gold);font-size:.68rem;font-weight:700;padding:3px 10px;border-radius:99px;letter-spacing:.05em;margin-bottom:12px;}
+  .article-hero h1{font-size:clamp(1.15rem,3.6vw,1.5rem);font-weight:700;color:var(--navy);line-height:1.45;margin-bottom:10px;}
+  .article-hero .meta{font-size:.74rem;color:var(--muted);}
+  .card{background:#fff;border:1px solid var(--border);border-radius:10px;padding:26px 24px;margin-bottom:20px;box-shadow:var(--card-shadow);}
+  .card h2{font-size:1rem;font-weight:700;color:var(--navy);margin-bottom:14px;display:flex;align-items:center;gap:8px;}
+  .card h2 .num{background:var(--navy);color:var(--gold);font-family:'DM Mono',monospace;font-size:.72rem;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+  .card h3{font-size:.9rem;font-weight:700;color:var(--navy);margin:16px 0 6px;}
+  .card p{font-size:.87rem;line-height:1.92;color:var(--ink);margin-bottom:12px;}
+  .card p:last-child{margin-bottom:0;}
+  .card ul{padding-left:20px;margin:8px 0 12px;}
+  .card li{font-size:.86rem;line-height:1.85;color:var(--ink);margin-bottom:6px;}
+  .table-wrap{overflow-x:auto;margin:14px 0;}
+  table{width:100%;border-collapse:collapse;font-size:.82rem;}
+  thead tr{background:var(--navy);color:#fff;}
+  thead th{padding:9px 11px;text-align:left;white-space:nowrap;}
+  tbody tr:nth-child(odd){background:#fff;}
+  tbody tr:nth-child(even){background:var(--paper);}
+  tbody td{padding:9px 11px;border-bottom:1px solid var(--border);line-height:1.6;}
+  .td-c{text-align:center;}
+  .td-r{text-align:right;font-family:'DM Mono',monospace;}
+  .td-bold{font-weight:700;color:var(--navy);}
+  .hint{font-size:.78rem;color:var(--muted);padding:10px 14px;background:var(--paper);border-left:3px solid var(--gold);border-radius:0 5px 5px 0;margin:14px 0;line-height:1.75;}
+  .example-box{background:var(--paper);border:1px solid var(--border);border-radius:8px;padding:15px 17px;margin:14px 0;font-size:.83rem;line-height:1.85;}
+  .example-box .ex-title{font-weight:700;color:var(--navy);margin-bottom:6px;}
+  .related-links{background:#fff;border:1px solid var(--border);border-radius:10px;padding:22px 24px;margin-bottom:20px;box-shadow:var(--card-shadow);}
+  .related-links h2{font-size:.92rem;font-weight:700;color:var(--navy);margin-bottom:14px;}
+  .related-links ul{list-style:none;display:flex;flex-direction:column;gap:10px;}
+  .related-links li a{font-size:.85rem;color:var(--navy);text-decoration:none;display:flex;align-items:center;gap:6px;}
+  .related-links li a::before{content:'→';color:var(--gold);}
+  .related-links li a:hover{color:var(--gold);}
+  .gs-editorial-bar{background:#f2ede3;border:1px solid #d8d0be;border-left:4px solid #0f2340;border-radius:8px;padding:14px 16px;margin:20px 0;font-size:.78rem;line-height:1.75;color:#1a1a2e;}
+  .gs-editorial-bar strong{color:#0f2340;}
+  .gs-editorial-bar a{color:#0f2340;font-weight:700;text-decoration:underline;}
+  .cta-box{background:var(--navy);border-radius:10px;padding:22px 24px;text-align:center;margin-top:20px;}
+  .cta-box p{color:rgba(255,255,255,.78);font-size:.85rem;margin-bottom:14px;line-height:1.7;}
+  .cta-btn{display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;font-family:'Noto Serif KR',serif;padding:12px 28px;border-radius:7px;text-decoration:none;font-size:.92rem;}
+  footer{text-align:center;padding:24px;font-size:.72rem;color:var(--muted);border-top:1px solid var(--border);line-height:1.8;}
+  footer a{color:var(--muted);}
+  @media(max-width:540px){.card,.article-hero{padding:20px 16px;}}
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1KXD1P0ZVC"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1KXD1P0ZVC');</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"공스코어","item":"https://gong-score.co.kr/"},{"@type":"ListItem","position":2,"name":"승진·인사 가이드","item":"https://gong-score.co.kr/guides.html"},{"@type":"ListItem","position":3,"name":"지방공무원 당직수당·대체휴무 및 야간·휴일근무수당 병급 구분 법리","item":"https://gong-score.co.kr/night-holiday-duty-allowance-guide.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"지방공무원 당직(숙직·일직) 수당·대체휴무 및 야간·휴일근무수당 병급 구분 법리","description":"「지방공무원 복무규정」 제4조 및 「지방공무원 수당 등에 관한 규정」 제15조~제17조 기준에 따른 숙직·일직 당직수당과 대체휴무 이월 요건, 일반직 시간외근무수당과 현업공무원 야간·휴일근무수당 산식 비교, 병급 불가 법리, 재택당직 및 비상근무 정산 기준을 정리했습니다.","image":"https://gong-score.co.kr/og-image.png","inLanguage":"ko","datePublished":"2026-12-15","dateModified":"2026-12-15","author":{"@type":"Organization","name":"공스코어 편집팀","url":"https://gong-score.co.kr/about.html"},"publisher":{"@type":"Organization","name":"공스코어","url":"https://gong-score.co.kr/","logo":{"@type":"ImageObject","url":"https://gong-score.co.kr/icon-512.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://gong-score.co.kr/night-holiday-duty-allowance-guide.html"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"일반 행정직 공무원이 주말이나 밤 10시 이후까지 일하면 야간·휴일근무수당을 받나요?","acceptedAnswer":{"@type":"Answer","text":"아닙니다. 「지방공무원 수당 등에 관한 규정」 제16조(야간근무수당)와 제17조(휴일근무수당)는 상시 교대근무·현업 지정 부서 등 현업공무원등에게 적용되는 수당입니다. 일반 행정직 공무원의 주말·공휴일 및 심야 근무는 제15조에 따른 시간외근무수당으로만 산정되며, 토요일·공휴일 근무 시 평일 1시간 공제 없이 실제 근무시간을 인정받습니다."}},{"@type":"Question","name":"당직(숙직·일직) 근무를 서면서 초과근무수당도 함께 청구할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"불가능합니다. 당직근무는 정규 직무와 구별되는 비상 대기·청사 경계 임무로 별도의 정액 당직수당이 지급되므로, 동일 시간대에 대하여 시간외근무수당을 중복 청구(병급)할 수 없습니다. 중복 수령 시 감사 적발 및 전액 환수 대상이 됩니다."}},{"@type":"Question","name":"대체휴무를 6주 이내에 못 쓰면 다음 해로 이월하거나 수당으로 정산받을 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"원칙적으로 어렵습니다. 「지방공무원 복무규정」 제4조 및 지자체 복무조례상 토요일·공휴일 근무 등에 따른 대체휴무는 사유 발생일로부터 통상 6주 이내에 사용해야 하며, 기한 내 사용하지 못하면 이월 적립되지 않고 자동 소멸되는 것이 원칙입니다."}}]}
+</script>
+<link rel="stylesheet" href="/gs-ui.css?v=20261121b">
+<script src="/gs-ui.js?v=20261121b" defer></script>
+</head>
+<body class="gs-page-guide">
+<div class="gs-menubar">
+  <div class="gs-in">
+    <a class="gs-logo" href="index.html"><span class="gs-logo-mark" aria-hidden="true">공</span><span>공<span style="color:#e2be5d">스코어</span></span></a>
+    <nav class="gs-nav-main" aria-label="사이트 주요 메뉴">
+      <a class="gs-nav-link" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg><span>평정점수</span></a>
+      <div class="gs-drop">
+        <button type="button" class="gs-drop-btn" aria-expanded="false" aria-haspopup="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><line x1="16" y1="15" x2="16.01" y2="15"/></svg><span>급여·수당 계산기</span><svg class="gs-drop-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="gs-drop-menu" role="menu">
+          <a href="salary-calculator.html" class=""><span class="dm-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg></span><span class="dm-txt"><strong>월급 실수령액 계산기</strong><small>2026 봉급표·수당·세금·기여금</small></span><span class="dm-arr" aria-hidden="true">›</span></a>
+          <a href="overtime-pay-calculator.html" class=""><span class="dm-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></svg></span><span class="dm-txt"><strong>초과근무수당 계산기</strong><small>직급별 단가·정액분·월 57시간 한도</small></span><span class="dm-arr" aria-hidden="true">›</span></a>
+          <a href="parental-leave-calculator.html" class=""><span class="dm-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span><span class="dm-txt"><strong>육아휴직수당 계산기</strong><small>상한액·두 번째 휴직자·한부모 특례</small></span><span class="dm-arr" aria-hidden="true">›</span></a>
+          <a href="retirement-allowance-calculator.html" class=""><span class="dm-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg></span><span class="dm-txt"><strong>명퇴·퇴직수당 계산기</strong><small>정년잔여기간·별표1 산식 자동 산출</small></span><span class="dm-arr" aria-hidden="true">›</span></a>
+          <a href="leave-compensation-calculator.html" class=""><span class="dm-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span><span class="dm-txt"><strong>연가일수·연가보상비 계산기</strong><small>재직기간별 연가·상하반기 정산</small></span><span class="dm-arr" aria-hidden="true">›</span></a>
+        </div>
+      </div>
+      <div class="gs-drop">
+        <button type="button" class="gs-drop-btn gs-drop-btn-2027" aria-expanded="false" aria-haspopup="true"><span class="gs-badge-new">2027</span><span>2027년 반영</span><svg class="gs-drop-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="gs-drop-menu" role="menu">
+          <a href="2027-pay-guide.html" class=""><span class="dm-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></span><span class="dm-txt"><strong>2027 봉급표·수당 변경 총정리</strong><small>3.9% 인상안 · 직급보조비 · 건보 동결</small></span><span class="dm-arr" aria-hidden="true">›</span></a>
+          <a href="salary-calculator.html?year=2027"><span class="dm-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg></span><span class="dm-txt"><strong>2027 월급 실수령액 계산기</strong><small>3.9% 인상 + 직급보조비 인상안 반영</small></span><span class="dm-arr" aria-hidden="true">›</span></a>
+          <a href="overtime-pay-calculator.html?year=2027"><span class="dm-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></svg></span><span class="dm-txt"><strong>2027 초과근무수당 계산기</strong><small>5~7급 60% 확대(약 +13.3%) 반영</small></span><span class="dm-arr" aria-hidden="true">›</span></a>
+          <a href="parental-leave-calculator.html?year=2027"><span class="dm-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span><span class="dm-txt"><strong>2027 육아휴직수당 계산기</strong><small>2027 예상 봉급표 기준 월별 수령액</small></span><span class="dm-arr" aria-hidden="true">›</span></a>
+          <a href="retirement-allowance-calculator.html?year=2027"><span class="dm-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg></span><span class="dm-txt"><strong>2027 명퇴·퇴직수당 계산기</strong><small>2027 예상 봉급·기준소득월액 적용</small></span><span class="dm-arr" aria-hidden="true">›</span></a>
+          <a href="leave-compensation-calculator.html?year=2027"><span class="dm-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span><span class="dm-txt"><strong>2027 연가보상비 계산기</strong><small>2027 예상 봉급표 1일 단가 자동 계산</small></span><span class="dm-arr" aria-hidden="true">›</span></a>
+        </div>
+      </div>
+      <a class="gs-nav-link" href="rental-housing.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/></svg><span>임대주택</span></a>
+      <a class="gs-nav-link on" href="guides.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span>가이드</span></a>
+      <a class="gs-nav-link" href="about.html"><span>소개</span></a>
+    </nav>
+    <button type="button" class="gs-mobile-btn" aria-expanded="false" aria-label="전체 메뉴 열기">☰ 전체 메뉴</button>
+  </div>
+  <div class="gs-mob-quick" aria-label="빠른 이동">
+    <a href="index.html" class="">평정점수 계산기</a>
+    <a href="salary-calculator.html" class="">월급 계산기</a>
+    <a href="overtime-pay-calculator.html" class="">초과근무수당 계산기</a>
+    <a href="parental-leave-calculator.html" class="">육아휴직수당 계산기</a>
+    <a href="retirement-allowance-calculator.html" class="">명퇴·퇴직수당 계산기</a>
+    <a href="leave-compensation-calculator.html" class="">연가보상비 계산기</a>
+    <a href="rental-housing.html" class="">임대주택 계산기</a>
+    <a href="2027-pay-guide.html" class="">2027 봉급표</a>
+    <a href="guides.html" class="on">인사 가이드</a>
+  </div>
+  <div class="gs-mobile-drawer" aria-label="모바일 전체 메뉴">
+    <div class="gs-mob-group-label">2027년 보수 3.9% 인상안 반영</div>
+    <div class="gs-mob-grid">
+      <a href="2027-pay-guide.html" class="">2027 봉급표 총정리</a>
+      <a href="salary-calculator.html?year=2027">2027 월급 계산기</a>
+      <a href="overtime-pay-calculator.html?year=2027">2027 초과근무수당</a>
+      <a href="parental-leave-calculator.html?year=2027">2027 육아휴직수당</a>
+      <a href="retirement-allowance-calculator.html?year=2027">2027 명퇴·퇴직수당</a>
+      <a href="leave-compensation-calculator.html?year=2027">2027 연가보상비</a>
+    </div>
+    <div class="gs-mob-group-label">2026 확정 · 승진 · 복지 계산기</div>
+    <div class="gs-mob-grid">
+      <a href="index.html" class="">평정점수 계산기</a>
+      <a href="salary-calculator.html" class="">월급 실수령액</a>
+      <a href="overtime-pay-calculator.html" class="">초과근무수당</a>
+      <a href="parental-leave-calculator.html" class="">육아휴직수당</a>
+      <a href="retirement-allowance-calculator.html" class="">명퇴·퇴직수당</a>
+      <a href="leave-compensation-calculator.html" class="">연가보상비</a>
+      <a href="rental-housing.html" class="">임대주택 합격선</a>
+    </div>
+    <div class="gs-mob-group-label">가이드 · 안내</div>
+    <div class="gs-mob-grid">
+      <a href="guides.html" class="on">승진·인사 가이드</a>
+      <a href="promotion-faq.html" class="">승진 평정 FAQ</a>
+      <a href="about.html" class="">서비스 소개</a>
+    </div>
+  </div>
+</div>
+
+<header>
+  <a href="index.html" style="text-decoration:none; color:inherit;"><p class="site-title">공<span>스코어</span></p></a>
+  <p>지방공무원 승진·보수 계산기와 실무 인사 가이드</p>
+  <div class="gold-line"></div>
+</header>
+
+<nav class="breadcrumb">
+  <a href="index.html">홈</a> &rsaquo; <a href="guides.html">승진·인사 가이드</a> &rsaquo; 당직수당·대체휴무·야간·휴일근무수당 법리
+</nav>
+
+<main>
+  <div class="article-hero">
+    <span class="tag">당직·휴일수당</span>
+    <h1>지방공무원 당직(숙직·일직) 수당·대체휴무 및 야간·휴일근무수당 병급 구분 법리</h1>
+    <p class="meta">최종 검수 2026년 12월 15일 · 「지방공무원 복무규정」 제4조 · 「지방공무원 수당 등에 관한 규정」 제15조~제17조 · 2026 봉급표 기준</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">1</span> 숙직·일직 당직근무 편성 원칙과 당직수당·의무 대체휴무 및 이월 사용 요건</h2>
+    <p>지방공무원이 정규 근무시간 이후나 주말·공휴일에 청사 방호, 민원 전화 응대, 재난 상황 전파와 같은 비상 대기 임무를 수행하는 제도가 <strong>당직근무</strong>입니다. 「지방공무원 복무규정」은 근무시간 외 및 공휴일 근무의 기본 틀을 규정하고, 구체적인 당직 편성·대체휴무·당직비 기준은 각 시·도와 시·군·구가 제정한 <strong>지방공무원 복무 조례</strong>와 <strong>당직 및 비상근무 규칙</strong>에 위임해 운영합니다. 통상적으로 토요일과 공휴일의 정상근무시간(09:00~18:00)에 준하여 편성하는 근무를 <strong>일직(日直)</strong>이라 부르고, 정상근무 또는 일직근무가 끝난 시각부터 다음 날 정상근무나 일직근무가 시작될 때까지 야간을 지키는 근무를 <strong>숙직(宿直)</strong>이라고 구분합니다.</p>
+    <p>당직을 서고 받는 <strong>당직수당(당직비)</strong>은 시간외근무수당처럼 호봉이나 직급별 시급 단가를 곱해 계산하는 노동 대가가 아니라, 식비와 교통비·야간 대기에 수반되는 실비보상 성격의 정액 경비입니다. 지방자치단체 예산편성 운영기준과 각 지자체 규칙에 따라 1회당 정액으로 편성·지급되며, 직급이 9급이든 6급이든 같은 청사에서 동일한 숙직·일직 명령을 수행하면 같은 금액의 당직비를 수령하게 됩니다. 이때 당직명령을 수행한 시간에 대해서는 시간당 급여 산식이 적용되지 않으므로, 숙직실에 15시간을 머물렀다고 해서 15시간분의 시간외근무수당을 별도로 계산하지 않는다는 점이 가장 기본적인 출발선입니다.</p>
+    <p>근무 피로 회복을 위해 보장되는 <strong>의무 대체휴무</strong>의 처리 방식 역시 실무에서 꼼꼼히 따져 보아야 합니다. 먼저 <strong>숙직근무자</strong>의 경우 대다수 지자체 당직 규칙이 업무상 불가피한 사유가 없는 한 숙직 종료 시각이 속하는 날(평일 아침 퇴근 후 당일)에 휴무하도록 정하고 있습니다. 만약 당일 부서 행사나 긴급 민원 처리 때문에 당일 휴무를 쓰지 못했을 때는 부서장 허가를 받아 규칙에서 정한 기한 내에 대체휴무를 지정해 사용해야 합니다. 한편 「지방공무원 복무규정」 제4조 제1항·제2항에 따라 일반 업무를 위해 토요일 또는 공휴일에 근무한 경우에도 소속 기관의 장은 다음 정상근무일을 휴무하게 할 수 있으며, 각 지자체 복무 조례는 휴일근무나 당직 후 대체휴무의 사용 기한을 통상 <strong>사유 발생일로부터 6주 이내</strong>로 제한하고 있습니다.</p>
+    <div class="hint">⚠️ <strong>대체휴무 이월 사용 불가 및 연가 전환 제도와의 차이</strong><br>
+    「지방공무원 복무규정」 제4조 제2항 및 지자체 복무 조례상 휴일·당직 대체휴무는 <strong>지정 기한(통상 6주 이내) 내 사용을 원칙</strong>으로 하며, 기한 내 소진하지 못한 휴무는 연가저축처럼 다음 연도로 이월 적립되거나 미사용 보상비로 자동 현금화되지 않고 소멸합니다. 반면 복무규정 제4조 제4항의 <strong>시간외근무 연가 전환</strong>은 수당을 받지 않는 대신 해당 초과근무시간을 연가로 바꾸어 쓰는 별도 제도이므로, 당직 후 주어지는 휴무와 혼동하지 말아야 합니다.</div>
+    <p>또한 대체휴무일을 사용하는 날의 급여·정근수당·초과근무 정액분 영향도 체크해야 합니다. 당직 후 부여받은 공무상 휴무나 대체휴무일은 본인이 연가를 낸 결근일이 아니라 복무규정과 당직 규칙에 따른 정상적인 직무 면제 휴무일에 해당합니다. 다만 월 10시간분을 지급하는 시간외근무수당 정액분의 '월 출근일수 15일 이상' 요건을 판정할 때는 실제 직무에 출근한 일수를 기준으로 계산하므로, 병가·연가와 달리 지자체별 복무 시스템상 당직 대체휴무일이 출근일수 산정에 어떻게 반영되는지 월별 근태 마감 전 확인하는 것이 안전합니다.</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">2</span> 일반 공무원 주말 시간외근무수당 vs 현업·교대근무자 휴일·야간근무수당 산식 비교</h2>
+    <p>공무원들이 수당 규정을 볼 때 가장 흔하게 오해하는 대목이 바로 <strong>'야간근무수당'</strong>과 <strong>'휴일근무수당'</strong>의 적용 대상입니다. 밤 10시가 넘어 사무실에 남아 결재 서류를 작성하거나 토요일·일요일에 출근해 행사를 지원하면 당연히 야간근무수당이나 휴일근무수당이 붙을 것이라고 생각하기 쉽지만, 법령 구조는 전혀 다릅니다. 「지방공무원 수당 등에 관한 규정」은 제15조(시간외근무수당), 제16조(야간근무수당), 제17조(휴일근무수당)를 엄격히 분리해 규정하고 있으며, <strong>제16조 야간근무수당과 제17조 휴일근무수당은 상시 교대근무나 특수 현업 직무를 수행하도록 지정된 '현업공무원 등'에게만 지급</strong>되는 수당입니다.</p>
+    <p>따라서 시청·구청·읍면동 행정복지센터에서 주 5일 통상근무(09:00~18:00)를 하는 일반 행정직·기술직 공무원이 평일 밤 11시까지 잔업하거나 일요일에 나와 민원 안내를 하더라도, 그 급여명세서에는 야간근무수당이나 휴일근무수당 항목이 찍히지 않고 전부 <strong>제15조 시간외근무수당</strong>으로 합산됩니다. 다만 평일 시간외근무는 1일 실적시간에서 식사·정리 시간 개념으로 1시간을 공제(예: 18시~21시 3시간 근무 시 2시간 인정)하는 반면, <strong>토요일 및 공휴일 근무는 1시간 공제 없이 실제 근무한 시간 전체를 인정</strong>한다는 차이가 있을 뿐입니다.</p>
+    <p>반대로 소방·자치경찰·상수도 정수장 교대조·보건소 응급실·도로 제설 상시 근무조처럼 인사권자가 현업공무원으로 지정한 교대근무자에게는 제16조와 제17조의 독자적인 산식이 작동합니다. <strong>야간근무수당(제16조)</strong>은 1일 8시간(통상 22:00~익일 06:00)을 기준으로 매 시간마다 시간외근무수당 기준호봉(해당 계급 10호봉) 봉급기준액의 <strong>209분의 1의 50퍼센트</strong>를 지급합니다. <strong>휴일근무수당(제17조)</strong>은 현업공무원 등이 공휴일 09:00~18:00(휴게시간 제외 8시간)에 정상 근무명령을 받아 일한 경우 <strong>1일에 대하여 봉급기준액의 26분의 1의 150퍼센트</strong>를 일액으로 산정합니다.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>구분 (2026년 봉급표 기준)</th><th class="td-r">기준봉급액 (10호봉×반영률)</th><th class="td-r">시간외근무 (1시간)</th><th class="td-r">야간근무 (1시간·현업)</th><th class="td-r">휴일근무 (1일·현업)</th></tr></thead>
+        <tbody>
+          <tr><td class="td-bold">9급 (10호봉 60%)</td><td class="td-r">1,525,620원</td><td class="td-r td-bold">10,949원</td><td class="td-r">3,649원</td><td class="td-r">88,016원</td></tr>
+          <tr><td class="td-bold">8급 (10호봉 60%)</td><td class="td-r">1,687,800원</td><td class="td-r td-bold">12,113원</td><td class="td-r">4,037원</td><td class="td-r">97,373원</td></tr>
+          <tr><td class="td-bold">7급 (10호봉 55%)</td><td class="td-r">1,723,315원</td><td class="td-r td-bold">12,368원</td><td class="td-r">4,122원</td><td class="td-r">99,422원</td></tr>
+          <tr><td class="td-bold">6급 (10호봉 55%)</td><td class="td-r">1,907,785원</td><td class="td-r td-bold">13,692원</td><td class="td-r">4,564원</td><td class="td-r">110,064원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>위 표의 2026년 실측 단가를 비교해 보면 세 수당의 구조적 차이가 한눈에 드러납니다. 7급 공무원의 경우 시간외근무수당 1시간 단가는 12,368원(<code>1,723,315 × 1/209 × 150%</code>, 원 미만 버림)이고, 현업 야간근무수당 1시간 단가는 그 정확히 3분의 1 수준인 4,122원(<code>1,723,315 × 1/209 × 50%</code>)입니다. 현업 휴일근무수당 1일 단가 99,422원(<code>1,723,315 × 1/26 × 150%</code>)을 8시간으로 나누면 시간당 약 12,427원이 되어 일반 시간외근무 단가와 거의 비슷하지만, 1개월을 26일(일요일 제외 개념)로 나누어 일괄 지급하는 산식 때문에 미세한 차이가 발생합니다. 아울러 2026년 10월 1일부터 일반 공무원의 시간외근무 1일 4시간 상한이 폐지되면서, 주말이나 평일 장시간 근무 시에도 월 57시간 한도(재난 등 예외 제외) 내에서는 실제 일한 시간을 온전히 인정받을 수 있게 되었습니다.</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">3</span> 휴일근무수당과 시간외근무수당의 동일 시간대 중복(병급) 불가 법리와 예외</h2>
+    <p>복무와 보수 감사에서 가장 빈번하게 지적되고 환수 처분으로 이어지는 쟁점이 바로 <strong>수당 간의 병급(중복 지급) 금지 원칙</strong>입니다. 먼저 당직근무와 초과근무의 관계부터 분명히 선을 그어야 합니다. 숙직이나 일직 당직명령을 받고 청사에 대기하는 공무원은 해당 시간 동안 당직수당이라는 별도 예산 항목의 보상을 받으므로, 같은 시간대에 초과근무(시간외근무) 지문을 찍거나 행정시스템으로 초과근무명령을 올려 수당을 이중으로 수령할 수 없습니다. 간혹 당직 도중 자기 부서의 밀린 서류를 처리했다는 이유로 시간외근무수당을 따로 청구하는 사례가 발생하나, 대법원 판례와 행정안전부 보수 운영지침은 당직근무 시간대 전체를 정규 직무와 분리된 당직시간으로 보아 시간외근무수당 병급을 전면 금지합니다.</p>
+    <p>두 번째 핵심 쟁점은 현업·교대근무자에게 적용되는 <strong>휴일근무수당(제17조)과 시간외근무수당(제15조)의 동일 시간대 중복 불가 법리</strong>입니다. 공휴일 09:00부터 18:00까지 8시간 근무한 현업공무원이 제17조에 따라 1일치 휴일근무수당(봉급기준액 × 1/26 × 150%)을 지급받았다면, 그 8시간에 대해서는 이미 통상임금의 150% 수준 보상이 완료된 것이므로 같은 8시간을 시간외근무 실적시간에 중복 합산할 수 없습니다. 만약 휴일에도 통상 8시간을 넘겨 18:00 이후 야간 연장근무를 추가로 수행했다면, 09:00~18:00의 8시간 구간은 휴일근무수당으로, 18:00 이후 초과한 시간 구간은 시간외근무수당으로 <strong>시간대를 엄격히 분리해 각각 산정</strong>해야 적법합니다.</p>
+    <p>그렇다면 <strong>야간근무수당(제16조)과 시간외근무수당(제15조)</strong>은 어떨까요? 이 두 수당은 법적 취지가 서로 다릅니다. 시간외근무수당은 소정근로시간을 초과해 일한 '연장근무'에 대한 보상인 반면, 야간근무수당은 22:00부터 다음 날 06:00까지 심야 시간대에 일한 '야간 가산(50%)'에 대한 보상입니다. 따라서 현업·교대근무자가 심야 시간대(22:00~06:00)에 소정근로시간 내 교대근무를 서면 기본급 외에 야간근무수당(50%)만 붙고, 만약 그 심야 시간대에 소정근로를 초과한 연장근무까지 함께 수행했다면 교대근무 편성표와 총 근로시간 산정 기준에 따라 시간외근무수당과 야간근무수당이 시간대별로 병산될 수 있습니다. 다만 이 경우에도 지자체별 현업공무원 근로시간 정산 기준에 따라 휴게시간·가산시간 공제 규칙을 정확히 적용해야 합니다.</p>
+    <div class="example-box">
+      <div class="ex-title">⚖️ 직무·직위별 초과근무 계열 수당 병급 제한 요약</div>
+      <ul>
+        <li><strong>당직근무(숙직·일직) 중 업무 처리:</strong> 정액 당직수당만 지급(시간외·야간·휴일근무수당 일체 병급 불가)</li>
+        <li><strong>현업공무원의 공휴일 8시간 근무:</strong> 제17조 휴일근무수당 지급(동일 8시간에 제15조 시간외근무수당 병급 불가, 8시간 초과분만 시간외 산정)</li>
+        <li><strong>현업공무원의 심야(22시~06시) 교대근무:</strong> 제16조 야간근무수당 지급(소정근로 초과 시 시간외근무수당과 구분 산정 가능)</li>
+        <li><strong>관리업무수당(제17조의2) 지급 대상자:</strong> 4급 이상 및 5급 과장·담당관·사업소장 등은 시간외·야간·휴일근무수당 <strong>전면 미지급</strong></li>
+        <li><strong>시간외근무 연가 전환 신청분:</strong> 복무규정 제4조 제4항에 따라 연가로 전환한 시간은 초과근무수당 정산에서 제외</li>
+      </ul>
+    </div>
+    <p>덧붙여 <strong>「지방공무원 수당 등에 관한 규정」 제17조의2</strong>가 정하는 관리업무수당(월봉급액의 9%) 지급 대상자 역시 반드시 짚고 넘어가야 할 예외 축입니다. 4급 이상 공무원과 5급 중 과장·담당관·읍면동장·사업소장 등 관리업무수당을 받는 보직자는 일반 시간외근무수당, 야간근무수당, 휴일근무수당을 일체 지급받지 못합니다. 다만 이들도 청사 당직이나 재난 비상근무 명령을 수행할 때 지자체 당직 규칙에 따른 실비성 당직비는 지급받을 수 있으며, 만약 관리업무수당 대상자가 아닌 일반 5급 무보직 팀장이나 연구관·지도관이라면 요건에 따라 시간외근무수당 대상자에 포함되므로 소속 기관의 관리업무수당 지정 현황을 먼저 확인해야 합니다.</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">4</span> 재택당직 및 비상근무(재난·을지연습) 발령 시 초과근무 인정 상한과 정산 실무</h2>
+    <p>전자경비시스템과 자동 착신전환 기술이 보편화되면서 많은 기초자치단체와 사업소, 읍면동 행정복지센터가 청사 상주 숙직 대신 <strong>재택당직</strong>을 운영하고 있습니다. 재택당직은 일과 종료 후 무인경비장치를 작동시키고 당직 전화를 자택이나 휴대전화로 착신 전환한 채 비상연락체계를 유지하는 근무 형태입니다. 각 지자체 당직 규칙은 재택당직자의 출근·초기 점검 시간(예: 퇴근 후 일정 시간 청사 대기 또는 주말 오전 청사 순찰)과 대기 성격에 맞춰 청사 상주 숙직비보다 감액된 정액 <strong>재택당직수당</strong>을 지급하거나, 일정 시간 이상 청사 상주가 없는 경우 수당·대체휴무를 별도 기준으로 제한합니다.</p>
+    <p>재택당직 중 실제로 새벽에 상수도 누수, 침수 민원, 경보 오작동 등이 발생해 청사나 현장으로 긴급 출동했다면 어떻게 정산할까요? 자택 대기 시간 자체는 재택당직 수당의 범위 안에 있으므로 초과근무수당으로 바꾸지 않지만, <strong>비상 출동 명령을 받아 실제 현장이나 청사에 출근해 공무를 처리한 시간</strong>에 대해서는 기관별 당직·복무 지침에 따라 사후 초과근무명령 확인(출퇴근 기록·출동일지 증빙)을 거쳐 시간외근무수당을 인정하거나 출장 여비·대체휴무로 처리할 수 있습니다. 다만 사후 승인을 받지 않고 구두 보고만 한 채 자택에서 전화 통화를 한 시간까지 임의로 초과근무를 청구하면 부당 청구로 간주되므로 출동 증빙과 부서장 결재를 반드시 남겨야 합니다.</p>
+    <p>한편 태풍·폭우·산불·감염병 등 재난 상황이나 <strong>을지연습</strong>, 선거 사무와 같이 「지방공무원 복무규정」 제2조의2·제2조의3에 따른 <strong>비상근무(제1호~제4호)</strong>가 발령되는 시기에는 평시의 초과근무 한도 규정이 크게 달라집니다. 평상시 일반 공무원의 시간외근무수당 실적분은 월 57시간을 넘길 수 없으나, 「지방공무원 수당 등에 관한 규정」 및 행정안전부 보수업무 등 처리지침은 <strong>「재난 및 안전관리 기본법」에 따른 재난이나 「자연재해대책법」에 따른 재해 발생 등으로 지자체장 또는 지방의회 의장이 시간외근무를 명한 경우 월 57시간 상한을 초과해 실근무시간을 인정</strong>할 수 있도록 예외를 두고 있습니다.</p>
+    <p>실무에서 비상근무 정산 시 가장 주의할 경계선은 두 가지입니다. 첫째, 을지연습이나 재난안전대책본부(지대본) 상황실 근무를 서면서 <strong>기존 당직자 역할까지 겸하는 경우</strong>입니다. 지대본 비상근무 명령을 받아 상황실에 투입된 일반 직원은 당직자가 아니므로 제15조 시간외근무수당(토·공휴일 공제 없음, 평일 1시간 공제 여부 기관 확인)을 받을 수 있지만, 같은 날 기존 청사 당직표에 편성되어 당직비를 받는 당직자는 중복으로 비상근무 초과근무수당을 받을 수 없습니다. 둘째, 을지연습 기간에 24시간 교대조로 편성되어 야간에 근무했더라도 일반 행정직 공무원이라면 현업 야간근무수당(제16조)으로 계산되지 않고 시간외근무수당(제15조) 한도 예외 인정 및 지자체별 비상근무 급식비·대체휴무 부여 기준으로 정산된다는 점을 기억해야 합니다.</p>
+    <div class="example-box">
+      <div class="ex-title">📋 당직·비상근무 수당 정산 실무 체크리스트</div>
+      <ul>
+        <li><strong>근태 중복 점검:</strong> 당직(숙직·일직·재택당직) 편성 시간과 시간외근무 지문·출장 여비(관내출장 일비) 신청 시간대가 겹치지 않는지 대조합니다.</li>
+        <li><strong>토·공휴일 공제 구분:</strong> 평일 시간외근무는 1시간을 공제하고, 토요일·공휴일 시간외근무는 공제 없이 실근무시간을 합산합니다(2026년 10월 1일 이후 1일 4시간 상한 폐지 반영).</li>
+        <li><strong>대체휴무 기한 관리:</strong> 숙직 익일 휴무 또는 공휴일 근무 대체휴무는 발생일로부터 6주 이내 사용 일정을 미리 잡아 기한 만료 소멸을 예방합니다.</li>
+        <li><strong>재난·을지연습 증빙:</strong> 월 57시간 상한을 초과하는 재난 비상근무는 지자체장 명의의 비상근무 발령 공문, 상황실 편성표, 실제 출퇴근 시각 로그를 한 묶음으로 보관합니다.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">5</span> 당직·야간·휴일근무수당 실무 핵심 Q&amp;A</h2>
+    <h3>Q1. 평일 밤 11시에 퇴근한 일반 행정직 7급 주무관도 22시~23시 1시간에 대해서는 야간근무수당(50%)이 추가되나요?</h3>
+    <p>추가되지 않습니다. 「지방공무원 수당 등에 관한 규정」 제16조 야간근무수당은 현업공무원 등에게만 적용됩니다. 일반 행정직 7급 주무관이 09시~18시 근무 후 23시까지 5시간을 연장 근무했다면 평일 1시간 공제를 적용한 4시간분에 대해 시간외근무수당 단가(2026년 7급 기준 시간당 12,368원 × 4시간 = 49,472원)만 지급됩니다.</p>
+    <h3>Q2. 토요일 일직을 선 뒤 평일에 대체휴무를 쓰면 그달 시간외근무수당 정액분(10시간)이 줄어드나요?</h3>
+    <p>원칙적으로 정액분 10시간은 월 실제 출근일수가 15일 이상이면 전액 지급되고, 15일 미만이면 모자라는 1일마다 15분의 1씩 감액됩니다. 토요일 일직 후 당직 규칙상 보장되는 휴무(또는 대체휴무)를 1일 사용하더라도 평일 총 출근일수가 15일 이상이라면 정액분 10시간에는 전혀 영향이 없습니다. 다만 연가·병가·공가 등이 겹쳐 월 출근일수가 15일 미만으로 내려갈 위험이 있는 달에는 복무 담당 부서에 대체휴무의 출근일수 산입 기준을 확인하는 것이 좋습니다.</p>
+    <h3>Q3. 부서 업무가 너무 바빠서 휴일근무 대체휴무를 6주 이내에 못 썼습니다. 지금이라도 시간외근무수당으로 바꿔 받을 수 있나요?</h3>
+    <p>불가능한 경우가 대부분입니다. 「지방공무원 복무규정」 제4조에 따라 토요일·공휴일 근무 시 수당 청구 대신 대체휴무(또는 휴무 명령)를 선택한 이후, 본인의 사용 지연이나 기한(6주) 도과로 휴무를 쓰지 못했다고 해서 이미 소멸한 대체휴무를 소급하여 시간외근무수당으로 현금 정산하는 것은 예산과 복무 규정상 허용되지 않습니다. 따라서 연말이나 행사 직후에는 대체휴무 사용 가능 일정을 먼저 확보하고, 불가피하게 업무가 몰려 6주 내 휴무 사용이 불가능한 사안이라면 처음부터 수당 청구 방식으로 복무 결재를 올리는 것이 합리적입니다.</p>
+  </div>
+
+  <div class="related-links">
+    <h2>📚 함께 읽으면 좋은 글</h2>
+    <ul>
+      <li><a href="overtime-pay-calculator.html">공무원 초과근무수당 계산기 (2026 단가·평일 1시간 공제·정액분·월 57시간 한도)</a></li>
+      <li><a href="leave-compensation-calculator.html">공무원 연가일수·연가보상비 계산기 (재직기간별 연가·상하반기 보상비)</a></li>
+      <li><a href="2027-pay-guide.html">2027년 공무원 봉급표·수당 변경 총정리 (5~7급 초과근무 60% 확대안 포함)</a></li>
+      <li><a href="jeonggeun-holiday-bonus.html">공무원 정근수당·정근수당가산금·명절휴가비 완전 정리 (2026)</a></li>
+      <li><a href="salary-calculator.html">공무원 월급 실수령액 계산기 (2026 봉급표·수당·세금·기여금)</a></li>
+      <li><a href="guides.html">승진·인사 가이드 전체 모음</a></li>
+    </ul>
+  </div>
+
+  <aside class="gs-editorial-bar" aria-label="콘텐츠 검수 정보">
+    <strong>📌 콘텐츠 검수 및 출처 안내</strong> · 작성·검수: <a href="about.html">공스코어 편집팀</a> · 최종 확인: 2026년 12월 15일<br>
+    국가법령정보센터(「지방공무원 복무규정」 제2조의2·제4조, 「지방공무원 수당 등에 관한 규정」 제15조~제17조의2) 및 2026년 일반직공무원 봉급표 원문을 대조해 작성했습니다.
+  </aside>
+
+  <div class="cta-box">
+    <p>내 직급의 2026년·2027년 시간외근무수당 단가와<br>평일·주말 초과근무 및 정액분(10시간) 예상 수령액을 바로 계산해 보세요.</p>
+    <a class="cta-btn" href="overtime-pay-calculator.html">🌙 2026 초과근무수당 계산하기</a>
+  </div>
+</main>
+
+<footer>
+  <p style="margin-bottom:8px; font-size:.74rem; color:#888;">본 가이드는 2026년 「지방공무원 복무규정」 및 「지방공무원 수당 등에 관한 규정」을 기준으로 제작되었습니다.<br>법령 개정에 따라 수치가 달라질 수 있으므로 정확한 내용은 <a href="https://www.law.go.kr" target="_blank" rel="noopener" style="color:var(--gold);">국가법령정보센터</a>에서 확인하세요.</p>
+  © 2026 공스코어 (gong-score.co.kr) ·
+  <a href="about.html">서비스 소개</a> &nbsp;|&nbsp;
+  <a href="privacy.html">개인정보처리방침</a> &nbsp;|&nbsp;
+  <a href="terms.html">이용약관</a> &nbsp;|&nbsp;
+  <a href="mailto:sj.gates@gmail.com" style="color:var(--gold);">문의: sj.gates@gmail.com</a>
+  <div data-install-wrap hidden style="margin-top:12px;"><button type="button" data-install style="background:#0f2340;color:#f0dfa0;border:1px solid #c8a84b;border-radius:999px;padding:7px 16px;font-family:inherit;font-size:.78rem;font-weight:700;cursor:pointer;">📲 공스코어 앱으로 설치</button></div>
+</footer>
+</body>
+</html>
