@@ -858,6 +858,42 @@ body:not(.gs-page-rental) tbody tr:nth-child(even) {
   background: #fafbfd !important;
 }
 
+/* 결과 카드(네이비 배경) 내부 상세 표 다크 테마 유지 */
+body:not(.gs-page-rental) .result-card table.r-table {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  border-radius: 10px;
+  overflow: hidden;
+}
+body:not(.gs-page-rental) .result-card table.r-table thead tr {
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: rgba(255, 255, 255, 0.85) !important;
+}
+body:not(.gs-page-rental) .result-card table.r-table thead th {
+  color: rgba(255, 255, 255, 0.85) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18) !important;
+}
+body:not(.gs-page-rental) .result-card table.r-table tbody tr,
+body:not(.gs-page-rental) .result-card table.r-table tbody tr:nth-child(odd) {
+  background: transparent !important;
+}
+body:not(.gs-page-rental) .result-card table.r-table tbody tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.04) !important;
+}
+body:not(.gs-page-rental) .result-card table.r-table tbody td {
+  color: #ffffff !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+  background: transparent !important;
+}
+body:not(.gs-page-rental) .result-card table.r-table tbody tr:last-child td {
+  border-bottom: none !important;
+}
+body:not(.gs-page-rental) .result-card table.r-table tbody td.r {
+  color: #f3dc96 !important;
+  font-family: var(--gs-mono) !important;
+  font-weight: 600 !important;
+}
+
 /* 안내 힌트 & 검수 박스 */
 body:not(.gs-page-rental) .hint {
   font-family: var(--gs-font) !important;

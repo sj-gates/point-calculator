@@ -131,10 +131,13 @@
   .check{display:flex;gap:9px;align-items:flex-start;font-size:.82rem;line-height:1.6;color:var(--ink);margin-top:14px;cursor:pointer;}
   .check input{width:18px;height:18px;margin-top:2px;accent-color:var(--navy);flex-shrink:0;}
   .check.hide{display:none;}
-  .r-table{width:100%;border-collapse:collapse;font-size:.76rem;margin-top:16px;}
-  .r-table th{color:rgba(255,255,255,.55);font-weight:600;text-align:left;padding:7px 8px;border-bottom:1px solid rgba(255,255,255,.15);white-space:nowrap;}
-  .r-table td{color:#fff;padding:8px;border-bottom:1px solid rgba(255,255,255,.08);white-space:nowrap;background:transparent;}
-  .r-table td.r{text-align:right;font-family:'DM Mono',monospace;color:var(--gold-lt);}
+  .r-table{width:100%;border-collapse:collapse;font-size:.76rem;margin-top:16px;background:rgba(255,255,255,.05);}
+  .r-table thead tr{background:rgba(255,255,255,.10);color:rgba(255,255,255,.85);}
+  .r-table th{color:rgba(255,255,255,.85);font-weight:600;text-align:left;padding:7px 8px;border-bottom:1px solid rgba(255,255,255,.18);white-space:nowrap;}
+  .r-table tbody tr,.r-table tbody tr:nth-child(odd){background:transparent;}
+  .r-table tbody tr:nth-child(even){background:rgba(255,255,255,.04);}
+  .r-table td{color:#fff;padding:8px;border-bottom:1px solid rgba(255,255,255,.10);white-space:nowrap;background:transparent;}
+  .r-table td.r{text-align:right;font-family:'DM Mono',monospace;color:var(--gold-lt);font-weight:600;}
   .r-wrap{overflow-x:auto;}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-1KXD1P0ZVC"></script>
@@ -148,7 +151,7 @@
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "공스코어", "item": "https://gong-score.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "육아휴직수당 계산기", "item": "https://gong-score.co.kr/parental-leave-calculator.html"}]}
 </script>
-<link rel="stylesheet" href="/gs-ui.css?v=20261121b">
+<link rel="stylesheet" href="/gs-ui.css?v=20261216a">
 <script src="/gs-ui.js?v=20261121b" defer></script>
 </head>
 <body class="gs-page-tool">
